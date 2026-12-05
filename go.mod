@@ -1,4 +1,4 @@
-go 1.26.11
+go 1.26.10
 
 module github.com/cosmos/cosmos-sdk
 
