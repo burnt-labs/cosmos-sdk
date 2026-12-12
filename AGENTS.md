@@ -96,3 +96,9 @@ Before requesting review:
 - Each has its own `go.mod` and Makefile. Use `make enterprise-<module>-<target>` or `make enterprise-all-<target>`.
 - **Different licensing** — review the LICENSE file in each enterprise module before use or copying code.
 - Tests: `make enterprise-poa-test` or `make enterprise-group-test`.
+
+## Learned rules
+
+<!-- tribunal:learned-rules:start -->
+- When changing unordered-transaction timeout validation or nonce pruning, keep their boundaries aligned: accept only timeouts strictly after the block time, since `AccountKeeper.RemoveExpiredUnorderedNonces` prunes timeouts at or before it; cover equality rejection, acceptance one nanosecond later, and execute → prune → replay rejection in `x/auth/ante/unordered_test.go`.
+<!-- tribunal:learned-rules:end -->
