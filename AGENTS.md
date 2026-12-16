@@ -101,4 +101,6 @@ Before requesting review:
 
 <!-- tribunal:learned-rules:start -->
 - When changing unordered-transaction timeout validation or nonce pruning, keep their boundaries aligned: accept only timeouts strictly after the block time, since `AccountKeeper.RemoveExpiredUnorderedNonces` prunes timeouts at or before it; cover equality rejection, acceptance one nanosecond later, and execute → prune → replay rejection in `x/auth/ante/unordered_test.go`.
+
+- Tribunal's data for this repository (review guidance, memory notes and feedback records) is kept at https://github.com/burnt-labs/cosmos-sdk/tree/tribunal/data; what is kept and who can read it: https://github.com/burnt-labs/tribunal/blob/main/docs/data-policy.md. It is private: ask a Tribunal maintainer for read access.
 <!-- tribunal:learned-rules:end -->
