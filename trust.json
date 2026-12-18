@@ -2,8 +2,8 @@
   "files": {
     "memory/INDEX.md": "3c279030a2a126e3442d34ad2eb08540435d3a974b6bfe9ebc4abfe04e0d6528",
     "memory/notes/unordered-nonce-expiry-boundary.md": "5233051bebaed5642b47b0e92faedf53a9bbe5e1bb987ae4a636d5f2d773cfa3",
-    "stats.json": "002a056ef556572c05b0bb7a051c200adc81ea4abc3378b23a9e3449ca40e577"
+    "stats.json": "25eef6c874b4e1eb8fcd9391b63704d533d7cf5c25bf950963a941e9b012be5a"
   },
-  "sealed": "e7eb46ad2067864e4ebf6a77d84b1197f570ede9",
+  "sealed": "b13f4ba0b3bbb02776821766be6a15f7a7960890",
   "version": 1
 }
