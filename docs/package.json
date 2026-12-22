@@ -37,7 +37,8 @@
     "@docusaurus/module-type-aliases": "2.4.1"
   },
   "overrides": {
-    "trim": "0.0.3"
+    "trim": "0.0.3",
+    "websocket-driver": "^0.8.1"
   },
   "browserslist": {
     "production": [
