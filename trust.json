@@ -1,9 +1,10 @@
 {
   "files": {
-    "memory/INDEX.md": "3c279030a2a126e3442d34ad2eb08540435d3a974b6bfe9ebc4abfe04e0d6528",
+    "memory/INDEX.md": "d3b318b3e11cf25234347a40dee46bcf4a68a1b821f8bbbac71e461c783948e6",
+    "memory/notes/docs-websocket-transitive-override.md": "2e00a2e3de75a0fb86d2632db094782cad876cf877208255c278872631111e79",
     "memory/notes/unordered-nonce-expiry-boundary.md": "5233051bebaed5642b47b0e92faedf53a9bbe5e1bb987ae4a636d5f2d773cfa3",
     "stats.json": "699ea6507d986bf9d88a1b038b1ed0b562f833b02972cdb2f117ecbaeaeca33b"
   },
-  "sealed": "09c354561f1ef42000302070ebf2f74664930c58",
+  "sealed": "1c705f9812a0db4482897ee97574416757e90513",
   "version": 1
 }
